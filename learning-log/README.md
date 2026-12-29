@@ -46,7 +46,17 @@ Record substantive learning, feedback, and changes to assessment judgment. Do no
 
 **Learning:** project-scope agreement, human access, application permissions, model-processing authorization, and deployment approval are distinct. A 12-project connector boundary does not mean every user may access all 12 projects or every record within one project.
 
-**Pending:** participant choice to retain or replace restricted candidates; reconciliation of named users, owners, sources, and audiences; publication scope; access architecture and evidence; provider and other readiness reviews. No actual access, credentials, source records, executed tests, or pilot authorization exists.
+**Status after that exchange:** retention or replacement of restricted candidates was pending, alongside user/owner/source/audience reconciliation, publication scope, access evidence, provider review, and other readiness work. The next entry records the retention choice.
+
+## Intake-to-decision simulation — Retain restricted projects
+
+**Participant contribution:** Veena chose to retain HLP-005 and HLP-009 rather than request substitutes. [SIM-06](../simulations/intake-to-decision/08-restricted-project-retention.md) records the choice; no additional business rationale, accepted controls, access approval, or risk acceptance is inferred.
+
+**Simulation development:** fictional data owners propose narrower source fields, named authorized audiences, and relevant processing, access, contractual, and handling evidence. The proposed requirements have not been accepted or implemented.
+
+**Learning:** retaining a use case for assessment is distinct from authorizing its data use or activation. Inclusion can preserve a business objective while readiness requirements remain visible.
+
+**Pending:** iteration 1 publication boundary; formal routing and evidence collection; source, audience, provider, operational, and evaluation readiness. No access, real records, test results, or pilot authorization exists.
 
 ## Entry template
 

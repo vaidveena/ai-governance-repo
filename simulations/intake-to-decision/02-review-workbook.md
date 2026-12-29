@@ -10,13 +10,13 @@ This workbook will incorporate Veena's actual choices in the exercise. Fictional
 | --- | --- |
 | Request | AIG-001, Project Brief |
 | Original submission | [SIM-01](01-intake-submission.md) |
-| Current state | Participant chose 12 individual project reports; fictional sponsor nominated a roster and supplied an access-planning response |
+| Current state | Participant retained the nominated 12-project assessment set, including HLP-005 and HLP-009; fictional data-owner review requirements are available |
 | Intake coordinator | Participant acting as AI Governance Program Manager |
 | Confirmed business need | Sponsor-reported reporting effort; baseline unverified |
-| Accepted system boundary | Individual-report preparation and a 12-project target aligned in the scenario; exact membership, publishing boundary, and access approvals pending |
+| Accepted system boundary | Proposed assessment membership is HLP-001 through HLP-012; individual-report focus aligned; input records, publishing boundary, and access/processing approvals pending |
 | Review route or tier | Not assigned; no statutory risk classification made |
 | Authorized activity | None recorded; fictional submission only |
-| Next input | Participant's treatment of the two restricted project candidates: retain for additional review or seek replacements |
+| Next input | Participant's iteration 1 publication boundary: private drafts with existing human publication workflow, or an integrated publish button for assessment |
 
 ## 2. Initial clarification request
 
@@ -33,17 +33,18 @@ The [clarification request](03-clarification-request.md) is a role-play artifact
 
 ## 3. Confirmed scope and revisions
 
-The participant proposed preparing individual reports for 12 projects and requested confirmation of the project list and required access in [SIM-04](05-iteration-1-scope-proposal.md). In the fictional response [SIM-05](06-project-roster-and-access-response.md), Maya aligns with this focus, nominates 12 projects, and agrees to defer the executive digest. Two nominated projects are restricted. The participant has not yet accepted their inclusion or requested substitutes. The publish button remains unresolved.
+The participant proposed preparing individual reports for 12 projects and requested confirmation of the project list and required access in [SIM-04](05-iteration-1-scope-proposal.md). In the fictional response [SIM-05](06-project-roster-and-access-response.md), Maya aligns with this focus, nominates 12 projects, and agrees to defer the executive digest. In [SIM-06](08-restricted-project-retention.md), the participant retains both restricted entries, HLP-005 and HLP-009. All 12 remain in the proposed assessment set; specific input records and processing permission are not established. The publish button remains unresolved.
 
 The original planned connector still covers 40 projects; it has not been reconfigured. An agreed business objective or nominated roster does not constitute access or processing authorization.
 
 | Revision | Trigger/evidence | Scope change | Requester acceptance | Effect on review |
 | --- | --- | --- | --- | --- |
 | SR-001 | Participant proposal SIM-04 and fictional response SIM-05 | Focus on 12 individual reports; sponsor agrees to defer digest; 28 other projects excluded from proposed iteration | Business sponsor aligns within fiction; exact membership and publishing unresolved | Reconcile roster, decide restricted candidates, and define required access/review evidence before any internal-data pilot |
+| SR-002 | Participant retention choice in SIM-06 | Retain HLP-005 and HLP-009; assessment set remains the nominated HLP-001 through HLP-012 | Participant accepts continued assessment of both restricted projects; no data/access or pilot approval | Add project-specific evidence requests; reconcile records, identities, permissions, and publishing boundary |
 
 ### Current project list and access request
 
-The [nominated roster](06-project-roster-and-access-response.md) contains HLP-001 through HLP-012. HLP-005 (Enterprise customer rollout) and HLP-009 (Security-remediation program) are sponsor-reported restricted candidates. All classifications and audience assignments are provisional; PM-01 through PM-12 are placeholders awaiting named-user mapping.
+The [nominated roster](06-project-roster-and-access-response.md) contains HLP-001 through HLP-012. The participant elected to retain HLP-005 (Enterprise customer rollout) and HLP-009 (Security-remediation program) in the assessment set. Their [fictional data-owner responses](08-restricted-project-retention.md) request narrower proposed inputs, audience mapping, provider/contract review where relevant, and evidence of access and handling controls. These are proposed review conditions, not grants. All classifications and audience assignments are provisional; PM-01 through PM-12 are placeholders awaiting named-user mapping.
 
 The same artifact separates governance-coordinator access, each preparer's source/draft access, reviewer access, the assistant's service identity, and operational access. These are proposed least-privilege requirements. **No access has been granted or technically validated.**
 
@@ -66,7 +67,9 @@ Initial review observations below are facilitator analysis of SIM-03, not comple
 | G-01: source authorization | Leo says sign-in is planned but project-level checks are not designed | Candidate project/data list, permission mapping, enforcement design, and negative test evidence |
 | G-02: output audience | Maya says report audiences differ and the leadership digest reaches a wider group | Named audiences and destination rules; appropriate data-owner review of derived disclosures |
 | G-03: accountability | Existing project roles are described; digest, correction, and service ownership are unresolved | Reconciled RACI, data/audience authority, accepted service and response ownership |
-| G-04: capability scope | SIM-04 focuses on 12 individual reports; SIM-05 defers digest but leaves publishing unresolved | Baseline exact project membership, resolve publication scope, and define change/reassessment triggers |
+| G-04: capability scope | SIM-04 focuses on 12 individual reports; SIM-05 defers digest; SIM-06 retains the nominated set including restricted projects | Baseline specific input records, resolve publication scope, and define change/reassessment triggers |
+
+SIM-06 introduces project-specific proposed review requirements for the retained restricted entries. The participant has not accepted the proposed input exclusions or an access design; no evidence closes G-01 through G-03.
 
 SIM-05 adds a nominated roster and proposed access requirements but does not close G-01 through G-03: actual record classification, owners, named users, effective permissions, audience approvals, and technical evidence are still missing. Restriction to 12 projects would not itself enforce each user's entitlements within them.
 

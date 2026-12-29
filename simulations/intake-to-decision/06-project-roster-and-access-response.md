@@ -73,6 +73,8 @@ Access provision and permission to send data to a model are separate decisions. 
 
 Not available: actual project documents, real logins or credentials, validated permission configuration, approved provider terms, test results, or pilot approval. No tool or connector has been accessed or provisioned.
 
-## Participant's next choice
+## Participant's next choice at receipt
 
 Decide whether to retain HLP-005 and HLP-009 as candidates subject to their additional review, or ask Maya to nominate two alternatives so iteration 1 still targets 12 projects. Replacing them could simplify the first scope, but would not waive ordinary access, provider, data, and evaluation requirements. No substitutes have been invented or accepted in this exhibit.
+
+**Subsequent participant choice:** [SIM-06](08-restricted-project-retention.md) records retention of both projects for assessment. The statements above preserve the position when this exhibit was prepared.

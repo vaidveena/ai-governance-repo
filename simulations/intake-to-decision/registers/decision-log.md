@@ -1,6 +1,6 @@
 # AIG-001 — Decision log
 
-**Two participant review choices are recorded. Fictional sponsor alignment on individual reports is documented; final project membership, publication scope, access approvals, routing, and pilot authorization remain pending.**
+**Three participant review choices are recorded. The nominated 12-project set is retained for assessment, including both restricted entries. Specific inputs, publication scope, access/processing approvals, routing, and pilot authorization remain pending.**
 
 ## REV-001 — Initial clarification topics
 
@@ -36,6 +36,22 @@
 | Access status | Proposed role-specific requirements only; no credentials, source content, permissions, or processing authorization provided |
 | Pending actions | ACT-003 restricted candidates; ACT-004 roster/entitlements; ACT-005 access design/evidence; ACT-006 publishing boundary |
 | Next review point | Participant decides how to handle restricted candidates, then scope/access evidence and release conditions are developed |
+
+## REV-003 — Retain both restricted projects for assessment
+
+| Field | Record |
+| --- | --- |
+| Exercise day/category | Day 2 / Review choice |
+| Origin | Actual participant reply: "I'd like to retain"; context preserved in [SIM-06](../08-restricted-project-retention.md) |
+| Participant | Veena, acting as AI Governance Program Manager |
+| Question addressed | Retain HLP-005 and HLP-009 or request two replacements? |
+| Evidence | Nominated roster and conditions in [SIM-05](../06-project-roster-and-access-response.md) |
+| Choice | Retain both restricted projects in the proposed assessment set, preserving HLP-001 through HLP-012 |
+| Rationale boundary | Participant expressed a preference to retain; no additional business rationale or risk acceptance was supplied |
+| Alternative | Request two replacement candidates; not selected |
+| Authority scope | Assessment membership only; no source access, model-processing authorization, control acceptance, or pilot approval |
+| Follow-up | SIM-06 supplies clearly labeled fictional data-owner review requirements; ACT-007 tracks further evidence needed |
+| Next review point | Decide publication boundary under ACT-006, then develop input, access, provider, and other readiness evidence |
 
 ## Decision categories
 
