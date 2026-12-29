@@ -53,8 +53,10 @@ All other projects still need ordinary classification, permission, provider, qua
 - **Publish button:** unresolved; the participant has not selected draft-only or integrated publication.
 - **Pilot start:** not authorized. Whether a subset could proceed if other projects remain unready is a later decision, not resolved by retaining all 12 for assessment.
 
-## Next participant choice
+## Next participant choice at receipt
 
 Decide whether iteration 1 should stop at producing private drafts for authorized human review, with publication through an existing approved human workflow, or retain an integrated publish button for assessment. The facilitator recommends draft-only to keep the first implementation boundary smaller, but the participant has not accepted that recommendation.
+
+**Subsequent choice:** [SIM-07](09-draft-only-scope-and-review-requests.md) records the participant's draft-only selection. The scope/readiness statements above preserve the position at this exhibit's preparation.
 
 [Return to review workbook](02-review-workbook.md)

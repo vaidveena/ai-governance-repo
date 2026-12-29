@@ -26,7 +26,7 @@ Follow the reasoning: [scope](case-studies/internal-ai-agent/01-context-and-scop
 
 ## Working simulation: from intake to decision
 
-The [guided intake-to-decision simulation](simulations/intake-to-decision/README.md) follows a fictional team's initial request through clarification, evidence review, scope changes, and an accountable decision. It is being developed round by round, with participant choices and stakeholder responses retained as distinct records. **Current stage: all 12 nominated projects retained for assessment, including two restricted entries; publication scope and access/processing approvals pending.**
+The [guided intake-to-decision simulation](simulations/intake-to-decision/README.md) follows a fictional team's initial request through clarification, evidence review, scope changes, and an accountable decision. It is being developed round by round, with participant choices and stakeholder responses retained as distinct records. Its overview records the current checkpoint and next participant task.
 
 ## Supporting technical work
 

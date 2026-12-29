@@ -1,6 +1,6 @@
 # AIG-001 — Review workbook
 
-**Working participant record · Round 2, project selection and access planning · No pilot authorization**
+**Working participant record · Round 3, initial design evidence review · No pilot authorization**
 
 This workbook will incorporate Veena's actual choices in the exercise. Fictional stakeholder agreement, technical effectiveness, and authorized decisions will not be inferred from editing this document.
 
@@ -10,13 +10,13 @@ This workbook will incorporate Veena's actual choices in the exercise. Fictional
 | --- | --- |
 | Request | AIG-001, Project Brief |
 | Original submission | [SIM-01](01-intake-submission.md) |
-| Current state | Participant retained the nominated 12-project assessment set, including HLP-005 and HLP-009; fictional data-owner review requirements are available |
+| Current state | Participant chose draft-only for all 12 retained projects; fictional sponsor agrees; initial engineering proposal available for review |
 | Intake coordinator | Participant acting as AI Governance Program Manager |
 | Confirmed business need | Sponsor-reported reporting effort; baseline unverified |
-| Accepted system boundary | Proposed assessment membership is HLP-001 through HLP-012; individual-report focus aligned; input records, publishing boundary, and access/processing approvals pending |
-| Review route or tier | Not assigned; no statutory risk classification made |
+| Accepted system boundary | HLP-001 through HLP-012; private individual drafts; authorized human review/publication outside assistant; input records and access/processing approvals pending |
+| Review route or tier | Coordinated review requests RR-01 through RR-05 drafted; assignments/commitments pending; no statutory risk classification made |
 | Authorized activity | None recorded; fictional submission only |
-| Next input | Participant's iteration 1 publication boundary: private drafts with existing human publication workflow, or an integrated publish button for assessment |
+| Next input | Participant's access-design observations and evidence requests in response to SIM-08 |
 
 ## 2. Initial clarification request
 
@@ -33,14 +33,15 @@ The [clarification request](03-clarification-request.md) is a role-play artifact
 
 ## 3. Confirmed scope and revisions
 
-The participant proposed preparing individual reports for 12 projects and requested confirmation of the project list and required access in [SIM-04](05-iteration-1-scope-proposal.md). In the fictional response [SIM-05](06-project-roster-and-access-response.md), Maya aligns with this focus, nominates 12 projects, and agrees to defer the executive digest. In [SIM-06](08-restricted-project-retention.md), the participant retains both restricted entries, HLP-005 and HLP-009. All 12 remain in the proposed assessment set; specific input records and processing permission are not established. The publish button remains unresolved.
+The participant proposed preparing individual reports for 12 projects and requested confirmation of the project list and required access in [SIM-04](05-iteration-1-scope-proposal.md). In [SIM-05](06-project-roster-and-access-response.md), the fictional sponsor nominates 12 and defers the digest. In [SIM-06](08-restricted-project-retention.md), the participant retains HLP-005 and HLP-009. In [SIM-07](09-draft-only-scope-and-review-requests.md), the participant chooses draft-only and the fictional sponsor agrees to defer integrated and scheduled publication. Specific input records, processing permission, and pilot authorization remain unestablished.
 
-The original planned connector still covers 40 projects; it has not been reconfigured. An agreed business objective or nominated roster does not constitute access or processing authorization.
+The original proposal used a broad connector spanning 40 projects. [SIM-08](10-engineering-design-proposal.md) now proposes a 12-project allowlist and membership checks, but no reconfiguration, implementation, or test has occurred. An agreed business objective or nominated roster does not constitute access or processing authorization.
 
 | Revision | Trigger/evidence | Scope change | Requester acceptance | Effect on review |
 | --- | --- | --- | --- | --- |
 | SR-001 | Participant proposal SIM-04 and fictional response SIM-05 | Focus on 12 individual reports; sponsor agrees to defer digest; 28 other projects excluded from proposed iteration | Business sponsor aligns within fiction; exact membership and publishing unresolved | Reconcile roster, decide restricted candidates, and define required access/review evidence before any internal-data pilot |
 | SR-002 | Participant retention choice in SIM-06 | Retain HLP-005 and HLP-009; assessment set remains the nominated HLP-001 through HLP-012 | Participant accepts continued assessment of both restricted projects; no data/access or pilot approval | Add project-specific evidence requests; reconcile records, identities, permissions, and publishing boundary |
+| SR-003 | Participant draft-only choice and fictional sponsor agreement in SIM-07 | Assistant produces private individual drafts; integrated publishing and scheduling deferred; PM uses existing authorized publication workflow | Participant selects draft-only; sponsor accepts within fiction | Verify technical action boundary; still assess source/draft access, provider processing, quality, oversight, and operations |
 
 ### Current project list and access request
 
@@ -52,7 +53,9 @@ The [working report template](07-working-project-report.md) supplies a structure
 
 ## 4. Review routing and dependencies
 
-Formal routing remains pending. The access request identifies likely contributors: PMO/project and data owners to reconcile the roster and entitlements; engineering/security/IT to define and validate enforcement; procurement/privacy to establish the provider-processing boundary; and business/operations owners to define review and support. These are facilitator-proposed dependencies, not accepted assignments or completed specialist reviews.
+The [scope and coordinated review requests](09-draft-only-scope-and-review-requests.md) define RR-01 data/ownership, RR-02 architecture/authorization, RR-03 provider/processing, RR-04 quality/oversight, and RR-05 operations/response. They identify proposed contributors, evidence, dependencies, and return points. Assignments, completion dates, and formal specialist review outcomes are not established. No actual messages were sent.
+
+The facilitator supplies SIM-08 as an authored engineering design to begin Round 3. Its arrival is part of the role-play, not proof that a request was sent or accepted.
 
 For each review selected later, specify the question to resolve, reviewer, requested evidence, dependency, and return point. Explain why it is relevant rather than sending every request through a generic checklist.
 
@@ -60,14 +63,14 @@ Do not treat sponsor urgency as an approval criterion. A useful response can off
 
 ## 5. Findings, risk treatment, and evidence sufficiency
 
-Initial review observations below are facilitator analysis of SIM-03, not completed specialist findings or participant-approved treatments.
+Initial review observations below are facilitator analysis of the scenario, not completed specialist findings or participant-approved treatments.
 
 | Issue | Basis | What remains to establish |
 | --- | --- | --- |
 | G-01: source authorization | Leo says sign-in is planned but project-level checks are not designed | Candidate project/data list, permission mapping, enforcement design, and negative test evidence |
-| G-02: output audience | Maya says report audiences differ and the leadership digest reaches a wider group | Named audiences and destination rules; appropriate data-owner review of derived disclosures |
+| G-02: output audience | Audiences differ; digest and integrated publication are now deferred, but drafts still require appropriate protection and human distribution controls | Named draft/reviewer access and authorized human publication path; data-owner review of derived disclosures |
 | G-03: accountability | Existing project roles are described; digest, correction, and service ownership are unresolved | Reconciled RACI, data/audience authority, accepted service and response ownership |
-| G-04: capability scope | SIM-04 focuses on 12 individual reports; SIM-05 defers digest; SIM-06 retains the nominated set including restricted projects | Baseline specific input records, resolve publication scope, and define change/reassessment triggers |
+| G-04: capability scope | SIM-07 settles draft-only scope for the retained 12; SIM-08 proposes an implementation boundary | Baseline input records; verify absence of disallowed actions; define change/reassessment triggers |
 
 SIM-06 introduces project-specific proposed review requirements for the retained restricted entries. The participant has not accepted the proposed input exclusions or an access design; no evidence closes G-01 through G-03.
 
@@ -76,6 +79,12 @@ SIM-05 adds a nominated roster and proposed access requirements but does not clo
 These are open issues for triage, not a full risk assessment. Provider processing, evaluation, logging, and other intake topics still need attention. Later findings will distinguish assertions, fictional documents, proposed controls, simulated test exhibits, and actually executed checks. See the [evidence register](registers/evidence-register.md).
 
 No residual-risk rating or risk acceptance has been assigned.
+
+### First engineering exhibit for participant review
+
+[SIM-08](10-engineering-design-proposal.md) proposes verified sign-in, a 12-project allowlist, backend checks against a weekly PMO membership file, a nightly source index, and user-bound drafts. It assumes project membership permits every indexed record and does not carry document-specific restrictions. All controls and checks are proposed and unexecuted.
+
+**Participant observations:** pending. Record the requested change or demonstration before judging access adequacy. In particular, the participant has not accepted the membership-file approach, index permission model, refresh latency, or proposed test coverage.
 
 ## 6. Recommendation and readiness
 

@@ -1,6 +1,6 @@
 # AIG-001 — Decision log
 
-**Three participant review choices are recorded. The nominated 12-project set is retained for assessment, including both restricted entries. Specific inputs, publication scope, access/processing approvals, routing, and pilot authorization remain pending.**
+**Four participant review choices are recorded. Iteration 1 is draft-only for the retained 12-project assessment set, including both restricted entries. Fictional sponsor scope agreement is documented. Specific inputs, access/processing approvals, review commitments, and pilot authorization remain pending.**
 
 ## REV-001 — Initial clarification topics
 
@@ -52,6 +52,23 @@
 | Authority scope | Assessment membership only; no source access, model-processing authorization, control acceptance, or pilot approval |
 | Follow-up | SIM-06 supplies clearly labeled fictional data-owner review requirements; ACT-007 tracks further evidence needed |
 | Next review point | Decide publication boundary under ACT-006, then develop input, access, provider, and other readiness evidence |
+
+## REV-004 — Draft-only iteration 1
+
+| Field | Record |
+| --- | --- |
+| Exercise day/category | Day 2 / Review choice |
+| Origin | Actual participant reply: "draft only"; preserved in [SIM-07](../09-draft-only-scope-and-review-requests.md) |
+| Participant | Veena, acting as AI Governance Program Manager |
+| Question addressed | Private drafts with an existing human publication workflow, or an integrated publish button? |
+| Evidence | Scope and restricted-project context in SIM-05 and SIM-06 |
+| Choice | Private individual drafts for authorized human review; publication outside the assistant through the existing authorized workflow |
+| Alternative | Integrated publish button; deferred along with scheduled publication and executive digest |
+| Rationale boundary | Participant selected draft-only; no additional business rationale, implementation effectiveness, or risk acceptance inferred |
+| Authority scope | Capability scope for review; no data access, provider approval, pilot authorization, or exemption from other requirements |
+| Fictional stakeholder follow-up | Maya accepts the narrower scope in SIM-07; delivery and specialist review commitments remain unestablished |
+| Actions and next review | ACT-006 scope choice complete; ACT-008 reviews SIM-08; RR-01 through RR-05 identify remaining coordinated evidence needs |
+| Reassessment trigger | Any proposal to add publication, scheduling, aggregation, additional projects, or other material scope/data/provider changes |
 
 ## Decision categories
 

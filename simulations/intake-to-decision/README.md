@@ -1,6 +1,6 @@
 # AI intake-to-decision: a guided working simulation
 
-**Status: in progress — Round 2, all 12 nominated projects retained for assessment.** Both restricted entries remain in scope with additional evidence requirements. The publication boundary and access/processing approvals remain pending. This is an authored fictional exercise developed with Veena Vaidyanathan. It is not an account of an actual organization, stakeholder consultation, test, or deployment approval.
+**Status: in progress — Round 3, draft-only scope settled and initial design ready for review.** All 12 nominated projects, including both restricted entries, remain in the assessment set. Access/processing and pilot approvals remain pending. This is an authored fictional exercise developed with Veena Vaidyanathan. It is not an account of an actual organization, stakeholder consultation, test, or deployment approval.
 
 ## Purpose
 
@@ -22,15 +22,15 @@ A fictional software company wants to pilot an assistant that prepares project s
 
 Read the [company and role brief](00-scenario-brief.md), then the [original intake submission](01-intake-submission.md). The [review workbook](02-review-workbook.md) is where we develop the participant's review and recommendation.
 
-**Resume here:** the participant [retained both restricted projects](08-restricted-project-retention.md) within the nominated 12-project assessment set. Review the additional fictional data-owner requirements and decide whether iteration 1 is draft-only or includes an integrated publish button for assessment. The [working report template](07-working-project-report.md) provides a proposed output structure. No access or pilot has been authorized.
+**Resume here:** the participant chose [draft-only scope](09-draft-only-scope-and-review-requests.md) for the retained 12. Review [SIM-08, the initial engineering proposal](10-engineering-design-proposal.md), and identify what must change or be demonstrated before accepting its permission model. The [working report template](07-working-project-report.md) provides a proposed output structure. No access or pilot has been authorized.
 
 ## Planned rounds
 
 | Round | Work together | Retained output | Current status |
 | --- | --- | --- | --- |
 | 1. Receive and clarify | Identify the first questions and preserve the request as submitted | Intake record and clarification request | Four participant questions retained; fictional responses prepared |
-| 2. Triage and route | Read fictional responses, confirm boundaries, and select relevant reviewers | Scope revision, routing rationale, and requests for evidence | In progress: all 12 retained for assessment; restricted-project requirements prepared; publication boundary and formal routing pending |
-| 3. Examine evidence | Assess supplied architecture, provider statements, data details, and planned checks | Evidence findings, risk updates, and action owners | Not started |
+| 2. Triage and route | Read fictional responses, confirm boundaries, and select relevant reviewers | Scope revision, routing rationale, and requests for evidence | Draft-only scope settled for retained 12; coordinated review requests drafted; reviewer commitments pending |
+| 3. Examine evidence | Assess supplied architecture, provider statements, data details, and planned checks | Evidence findings, risk updates, and action owners | In progress: initial fictional engineering proposal supplied; participant observations pending |
 | 4. Resolve gaps | Handle pushback, dependencies, incomplete answers, and proposed mitigations | Revised plan, open issues, and any exception request | Not started |
 | 5. Prepare a recommendation | Compare options, residual uncertainty, business value, and readiness conditions | Decision memo and meeting agenda | Not started |
 | 6. Record the decision | Simulate the authorized decision forum, including conditions or dissent | Fictional decision record with accountable roles and follow-up | Not started |

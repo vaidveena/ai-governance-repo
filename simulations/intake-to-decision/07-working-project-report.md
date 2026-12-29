@@ -44,7 +44,7 @@ List source records and dates, missing or stale material, conflicts, excluded co
 - **Audience and sensitivity checked by / date:** pending.
 - **Corrections or rejected claims:** to record after review.
 - **Disposition:** pending — revise, reject, or authorize a specific distribution through the agreed workflow.
-- **Publication capability and route:** unresolved in the simulation; no publish action is authorized by this template.
+- **Publication capability and route:** iteration 1 is draft-only under SIM-07. An authorized PM reviews and publishes outside the assistant through the existing approved workflow; no integrated publish action is included. No distribution is authorized by this template.
 
 ## Preparation and review effort
 

@@ -16,7 +16,7 @@ This pillar addresses the organizational system around AI: executive sponsorship
 
 The internal agent case study includes a [defined system boundary](../case-studies/internal-ai-agent/01-context-and-scope.md), an [operating model](../case-studies/internal-ai-agent/05-operating-model.md), and a [deployment decision record](../case-studies/internal-ai-agent/07-deployment-decision.md).
 
-The [intake-to-decision simulation](../simulations/intake-to-decision/README.md) is an additional exercise in progress. It develops the questions, coordination, evidence judgments, and review decisions that lead to a defined assessment scope. Current stage: all 12 nominated projects retained for assessment, including two restricted entries; publication scope and access/processing approvals pending.
+The [intake-to-decision simulation](../simulations/intake-to-decision/README.md) is an additional exercise in progress. It develops the questions, coordination, evidence judgments, and review decisions that lead to a defined assessment scope. Its overview links the current checkpoint and the records of participant choices, stakeholder responses, and open evidence needs.
 
 The roles are hypothetical. A live engagement would validate organizational authority, staffing, and existing policies before assigning accountability.
 

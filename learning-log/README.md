@@ -56,7 +56,19 @@ Record substantive learning, feedback, and changes to assessment judgment. Do no
 
 **Learning:** retaining a use case for assessment is distinct from authorizing its data use or activation. Inclusion can preserve a business objective while readiness requirements remain visible.
 
-**Pending:** iteration 1 publication boundary; formal routing and evidence collection; source, audience, provider, operational, and evaluation readiness. No access, real records, test results, or pilot authorization exists.
+**Status after that exchange:** iteration 1 publication scope and the remaining readiness evidence were pending. The next entry records the draft-only choice; no access, records, test results, or pilot authorization had been provided.
+
+## Intake-to-decision simulation — Draft-only scope and first design review
+
+**Participant contribution:** Veena selected "draft only." [SIM-07](../simulations/intake-to-decision/09-draft-only-scope-and-review-requests.md) records this choice and a separately labeled fictional sponsor acceptance. The assistant's scope is private per-project drafts for the retained 12, with authorized human review and publication through an existing workflow.
+
+**Prepared:** coordinated review requests for data/ownership, access architecture, provider processing, quality/oversight, and operations. Requests identify proposed recipients and return points without inventing accepted staffing, dates, or completed reviews.
+
+**Next exhibit:** [SIM-08](../simulations/intake-to-decision/10-engineering-design-proposal.md) supplies an authored fictional design with weekly project-membership checks, a nightly retrieval index, and no document-specific permissions in the index. It is a proposal, not implemented or tested behavior. Participant review is pending.
+
+**Learning:** removing publication narrows the action boundary; source confidentiality, draft access, provider processing, and output quality still need evidence.
+
+**Pending:** participant design observations and evidence requests; exact inputs and identities; provider, evaluation, operational, and authorized pilot decisions. No actual model or control test was run.
 
 ## Entry template
 
