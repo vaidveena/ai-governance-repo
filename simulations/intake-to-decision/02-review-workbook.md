@@ -1,6 +1,6 @@
 # AIG-001 — Review workbook
 
-**Working participant record · Round 2, scope proposal pending · Clarification choice recorded; no pilot decision**
+**Working participant record · Round 2, project selection and access planning · No pilot authorization**
 
 This workbook will incorporate Veena's actual choices in the exercise. Fictional stakeholder agreement, technical effectiveness, and authorized decisions will not be inferred from editing this document.
 
@@ -10,13 +10,13 @@ This workbook will incorporate Veena's actual choices in the exercise. Fictional
 | --- | --- |
 | Request | AIG-001, Project Brief |
 | Original submission | [SIM-01](01-intake-submission.md) |
-| Current state | Four participant clarifications recorded; fictional stakeholder responses available for review |
+| Current state | Participant chose 12 individual project reports; fictional sponsor nominated a roster and supplied an access-planning response |
 | Intake coordinator | Participant acting as AI Governance Program Manager |
 | Confirmed business need | Sponsor-reported reporting effort; baseline unverified |
-| Accepted system boundary | Not yet established |
+| Accepted system boundary | Individual-report preparation and a 12-project target aligned in the scenario; exact membership, publishing boundary, and access approvals pending |
 | Review route or tier | Not assigned; no statutory risk classification made |
 | Authorized activity | None recorded; fictional submission only |
-| Next input | Participant's proposed pilot-review scope: include, defer, and prerequisites |
+| Next input | Participant's treatment of the two restricted project candidates: retain for additional review or seek replacements |
 
 ## 2. Initial clarification request
 
@@ -33,15 +33,27 @@ The [clarification request](03-clarification-request.md) is a role-play artifact
 
 ## 3. Confirmed scope and revisions
 
-The sponsor has clarified the requested pilot as 12 project reports, an optional publish button, and a desired executive digest. The planned connector still covers 40 projects. These are requested capabilities and claimed design details, not an accepted system boundary. No scope reduction has been agreed. Preserve the original submission and record any later negotiated revision below.
+The participant proposed preparing individual reports for 12 projects and requested confirmation of the project list and required access in [SIM-04](05-iteration-1-scope-proposal.md). In the fictional response [SIM-05](06-project-roster-and-access-response.md), Maya aligns with this focus, nominates 12 projects, and agrees to defer the executive digest. Two nominated projects are restricted. The participant has not yet accepted their inclusion or requested substitutes. The publish button remains unresolved.
+
+The original planned connector still covers 40 projects; it has not been reconfigured. An agreed business objective or nominated roster does not constitute access or processing authorization.
 
 | Revision | Trigger/evidence | Scope change | Requester acceptance | Effect on review |
 | --- | --- | --- | --- | --- |
-| None | SIM-01 and SIM-03 | No accepted revision; requested scope is better understood | No narrower proposal submitted yet | Participant scope proposal pending |
+| SR-001 | Participant proposal SIM-04 and fictional response SIM-05 | Focus on 12 individual reports; sponsor agrees to defer digest; 28 other projects excluded from proposed iteration | Business sponsor aligns within fiction; exact membership and publishing unresolved | Reconcile roster, decide restricted candidates, and define required access/review evidence before any internal-data pilot |
+
+### Current project list and access request
+
+The [nominated roster](06-project-roster-and-access-response.md) contains HLP-001 through HLP-012. HLP-005 (Enterprise customer rollout) and HLP-009 (Security-remediation program) are sponsor-reported restricted candidates. All classifications and audience assignments are provisional; PM-01 through PM-12 are placeholders awaiting named-user mapping.
+
+The same artifact separates governance-coordinator access, each preparer's source/draft access, reviewer access, the assistant's service identity, and operational access. These are proposed least-privilege requirements. **No access has been granted or technically validated.**
+
+The [working report template](07-working-project-report.md) supplies a structure for individual reports. It contains no source-derived status, dates, commitments, or completed review.
 
 ## 4. Review routing and dependencies
 
-Pending the participant's triage. For each chosen review, specify the question to resolve, the relevant reviewer, requested evidence, dependency, and return point. Explain why a review is relevant rather than sending every request through a generic checklist.
+Formal routing remains pending. The access request identifies likely contributors: PMO/project and data owners to reconcile the roster and entitlements; engineering/security/IT to define and validate enforcement; procurement/privacy to establish the provider-processing boundary; and business/operations owners to define review and support. These are facilitator-proposed dependencies, not accepted assignments or completed specialist reviews.
+
+For each review selected later, specify the question to resolve, reviewer, requested evidence, dependency, and return point. Explain why it is relevant rather than sending every request through a generic checklist.
 
 Do not treat sponsor urgency as an approval criterion. A useful response can offer a staged or narrowed path while material questions are addressed.
 
@@ -54,7 +66,9 @@ Initial review observations below are facilitator analysis of SIM-03, not comple
 | G-01: source authorization | Leo says sign-in is planned but project-level checks are not designed | Candidate project/data list, permission mapping, enforcement design, and negative test evidence |
 | G-02: output audience | Maya says report audiences differ and the leadership digest reaches a wider group | Named audiences and destination rules; appropriate data-owner review of derived disclosures |
 | G-03: accountability | Existing project roles are described; digest, correction, and service ownership are unresolved | Reconciled RACI, data/audience authority, accepted service and response ownership |
-| G-04: capability scope | Pilot drafting, publishing, aggregation, future scheduling, and later expansion appear in one request | Negotiated initial boundary, exclusions, and change/reassessment triggers |
+| G-04: capability scope | SIM-04 focuses on 12 individual reports; SIM-05 defers digest but leaves publishing unresolved | Baseline exact project membership, resolve publication scope, and define change/reassessment triggers |
+
+SIM-05 adds a nominated roster and proposed access requirements but does not close G-01 through G-03: actual record classification, owners, named users, effective permissions, audience approvals, and technical evidence are still missing. Restriction to 12 projects would not itself enforce each user's entitlements within them.
 
 These are open issues for triage, not a full risk assessment. Provider processing, evaluation, logging, and other intake topics still need attention. Later findings will distinguish assertions, fictional documents, proposed controls, simulated test exhibits, and actually executed checks. See the [evidence register](registers/evidence-register.md).
 

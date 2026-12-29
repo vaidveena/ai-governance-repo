@@ -34,7 +34,19 @@ Record substantive learning, feedback, and changes to assessment judgment. Do no
 
 **Learning:** distinguish service credentials from effective user-level authorization, RACI from access permissions, and source access from the audience for a derived report. Aggregation can introduce a new distribution boundary.
 
-**Pending:** the participant's proposed initial scope and subsequent routing. No scope reduction or pilot has been approved; provider, technical, privacy, quality, and operational evidence remain open.
+**Status after that exchange:** the participant's proposed initial scope and subsequent routing were pending. The next entry records the participant's proposal. No pilot had been approved; provider, technical, privacy, quality, and operational evidence remained open.
+
+## Intake-to-decision simulation — Iteration 1 scope and access
+
+**Participant contribution:** Veena chose preparation of individual reports for 12 projects and requested confirmation of the projects and required access. [SIM-04](../simulations/intake-to-decision/05-iteration-1-scope-proposal.md) retains the actual wording and distinguishes facilitator clarification.
+
+**Simulation development:** [SIM-05](../simulations/intake-to-decision/06-project-roster-and-access-response.md) supplies a fictional sponsor-nominated roster with ten provisionally internal projects and two restricted candidates. The fictional sponsor agrees to defer the executive digest; the publish button remains unresolved. Engineering/security responses specify proposed access-review requirements and do not grant access.
+
+**Artifact:** a [working per-project report template](../simulations/intake-to-decision/07-working-project-report.md) provides a common preparation/review structure without fabricated statuses or completed reports.
+
+**Learning:** project-scope agreement, human access, application permissions, model-processing authorization, and deployment approval are distinct. A 12-project connector boundary does not mean every user may access all 12 projects or every record within one project.
+
+**Pending:** participant choice to retain or replace restricted candidates; reconciliation of named users, owners, sources, and audiences; publication scope; access architecture and evidence; provider and other readiness reviews. No actual access, credentials, source records, executed tests, or pilot authorization exists.
 
 ## Entry template
 

@@ -1,6 +1,6 @@
 # AI intake-to-decision: a guided working simulation
 
-**Status: in progress — Round 2, participant scope proposal pending.** Four participant questions are recorded and fictional stakeholder responses are available. This is an authored fictional exercise developed with Veena Vaidyanathan. It is not an account of an actual organization, stakeholder consultation, test, or deployment approval.
+**Status: in progress — Round 2, 12-project scope and access planning.** A fictional roster and access response are available; treatment of two restricted candidates, the publication boundary, and access approvals remain pending. This is an authored fictional exercise developed with Veena Vaidyanathan. It is not an account of an actual organization, stakeholder consultation, test, or deployment approval.
 
 ## Purpose
 
@@ -22,14 +22,14 @@ A fictional software company wants to pilot an assistant that prepares project s
 
 Read the [company and role brief](00-scenario-brief.md), then the [original intake submission](01-intake-submission.md). The [review workbook](02-review-workbook.md) is where we develop the participant's review and recommendation.
 
-**Resume here:** review the [participant clarifications](03-clarification-request.md) and [fictional stakeholder responses](04-stakeholder-responses.md), then propose what the first pilot review should include and defer. No scope reduction, review route, or pilot has been approved.
+**Resume here:** the participant proposed [12 individual reports and required access](05-iteration-1-scope-proposal.md). Review the [fictional nominated roster and access response](06-project-roster-and-access-response.md), then decide how to handle its two restricted candidates. The [working report template](07-working-project-report.md) provides a proposed output structure. No access or pilot has been authorized.
 
 ## Planned rounds
 
 | Round | Work together | Retained output | Current status |
 | --- | --- | --- | --- |
 | 1. Receive and clarify | Identify the first questions and preserve the request as submitted | Intake record and clarification request | Four participant questions retained; fictional responses prepared |
-| 2. Triage and route | Read fictional responses, confirm boundaries, and select relevant reviewers | Scope revision, routing rationale, and requests for evidence | In progress: participant scope proposal pending |
+| 2. Triage and route | Read fictional responses, confirm boundaries, and select relevant reviewers | Scope revision, routing rationale, and requests for evidence | In progress: 12-project individual-report focus aligned; roster/access response prepared; restricted candidates and publishing unresolved |
 | 3. Examine evidence | Assess supplied architecture, provider statements, data details, and planned checks | Evidence findings, risk updates, and action owners | Not started |
 | 4. Resolve gaps | Handle pushback, dependencies, incomplete answers, and proposed mitigations | Revised plan, open issues, and any exception request | Not started |
 | 5. Prepare a recommendation | Compare options, residual uncertainty, business value, and readiness conditions | Decision memo and meeting agenda | Not started |

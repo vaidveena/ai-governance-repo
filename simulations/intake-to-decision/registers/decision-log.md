@@ -1,6 +1,6 @@
 # AIG-001 — Decision log
 
-**One participant clarification choice is recorded. Scope, routing, stakeholder approval, and pilot authorization remain pending.**
+**Two participant review choices are recorded. Fictional sponsor alignment on individual reports is documented; final project membership, publication scope, access approvals, routing, and pilot authorization remain pending.**
 
 ## REV-001 — Initial clarification topics
 
@@ -18,6 +18,24 @@
 | Outcome/follow-up | Facilitator supplied fictional answers in [SIM-03](../04-stakeholder-responses.md); participant scope proposal is ACT-002 |
 | Uncertainty | Stakeholder responses are unverified scenario assertions; no controls have been assessed as effective |
 | Next review point | Review scope and routing after participant considers SIM-03; revisit clarification needs when new evidence appears |
+
+## REV-002 — Iteration 1 individual reports and required access
+
+| Field | Record |
+| --- | --- |
+| Exercise day/category | Day 1 / Review choice |
+| Origin | Actual participant input in SIM-04; applied to a fictional request |
+| Participant | Veena, acting as AI Governance Program Manager |
+| Question addressed | What should iteration 1 focus on, and what is needed to prepare it? |
+| Evidence | [SIM-03](../04-stakeholder-responses.md) and [participant request SIM-04](../05-iteration-1-scope-proposal.md) |
+| Choice | Prepare individual reports for 12 projects; seek confirmation of the project list and required access |
+| Rationale boundary | Participant specified the scope and access need; no additional rationale, blanket-access request, or technical approval is inferred |
+| Alternatives | Participant did not select aggregation, publishing, or a disposition for the two restricted projects in this exchange |
+| Authority scope | Business-scope proposal and access request coordination; no access grant, specialist sign-off, or pilot authorization |
+| Fictional stakeholder follow-up | In SIM-05 Maya aligns with individual reports, defers the digest, and nominates 12 projects; publishing remains requested, and two restricted entries require a participant scope choice |
+| Access status | Proposed role-specific requirements only; no credentials, source content, permissions, or processing authorization provided |
+| Pending actions | ACT-003 restricted candidates; ACT-004 roster/entitlements; ACT-005 access design/evidence; ACT-006 publishing boundary |
+| Next review point | Participant decides how to handle restricted candidates, then scope/access evidence and release conditions are developed |
 
 ## Decision categories
 
