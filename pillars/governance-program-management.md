@@ -14,6 +14,8 @@ This pillar addresses the organizational system around AI: executive sponsorship
 
 ## Evidence in this portfolio
 
+**[An AI Management System in Action](../case-studies/iso42001-operating-model/README.md)** is a separate operating-model simulation intended to illustrate ISO/IEC 42001 alignment concepts. It follows a supplier-change handoff gap through Plan–Do–Check–Act, with linked inventory, audit, corrective-action and management-review records. All operational findings/results are fictional; detailed normative-clause and Annex A alignment is unverified.
+
 **[Governing AI-Assisted Rental Application Review](../case-studies/real-estate-nist-rmf/README.md)** applies NIST AI RMF 1.0 to a fictional California real-estate use case. The completed blueprint connects all four functions to authority, applicant impacts, proposed evaluation/controls, risk treatment, and a readiness recommendation. Its mapping verifies 18 selected Core outcomes while keeping operational evidence and legal applicability gaps visible.
 
 **[From AI Idea to Governed Review](../case-studies/ai-use-case-intake/README.md)** is the completed worked example for this pillar. It demonstrates request capture, scope clarification, accountability, proposed review routing, evidence-gap tracking, and a documented intake handoff. A [reusable intake template](../templates/ai-use-case-intake.md) supports adaptation.

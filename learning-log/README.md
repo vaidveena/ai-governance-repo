@@ -108,6 +108,16 @@ The exercise is paused at the engineering access-design review. Participant obse
 
 **Recommendation:** synthetic-data sandbox only after its conditions and ordinary tool approval; hold real-applicant processing and operational use pending evidence and authorized decisions. No tests, approvals, specialist findings, consultations, or measured benefits were invented to complete the portfolio blueprint.
 
+## Separate ISO/IEC 42001 operating-model case
+
+**User direction:** create a separate case study and remove ISO material from the main README. The main README section was removed and remains absent.
+
+**Pillar and finish line:** AI Governance Program Management; one self-contained [AIMS operating-model simulation](../case-studies/iso42001-operating-model/README.md) covering a complete PDCA event and its traceable records.
+
+**Delivered:** scope, inventory, objectives, roles/control-selection approach, supplier notice SUP-017, change/hold CHG-017, audit finding NC-01, corrective action CA-01, four authored verification cases, management review MR-01, source/evidence limits and Upwork copy. The process finding closes in the narrative; the affected service remains suspended pending separate provider/domain approval. AI-03 preserves the existing NIST case's design-stage hold.
+
+**Evidence boundary:** all audit, action, verification and leadership outcomes are authored fictional exhibits. No actual tests, audit, training, deployment, effectiveness improvement or certification is claimed. The ISO landing page was inaccessible and authorized standard text was unavailable; detailed clause/Annex A alignment is not verified.
+
 ## Entry template
 
 - **Date and artifact/version:**

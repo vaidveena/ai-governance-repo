@@ -16,6 +16,10 @@ The [extended simulation](simulations/intake-to-decision/README.md) is optional 
 
 **[Governing AI-Assisted Rental Application Review](case-studies/real-estate-nist-rmf/README.md)** leads with **AI Governance Program Management**, supported by risk assessment. The finish line is complete: one worked implementation blueprint across Govern, Map, Measure and Manage, an 18-outcome verified source mapping, a risk/evaluation design, and a documented readiness recommendation. No system tests, actual organizational implementation, or legal/deployment approval are claimed.
 
+## Completed example — AIMS operating-model simulation
+
+**[An AI Management System in Action](case-studies/iso42001-operating-model/README.md)** is a standalone **AI Governance Program Management** case. The finish line is one worked PDCA cycle with scope/inventory/objectives, supplier-change records, an internal-audit finding, correction and cause analysis, scripted verification, and management review. It illustrates ISO/IEC 42001 alignment concepts; full clause/Annex A verification, actual implementation/audit evidence and certification are outside the completed simulation.
+
 ## Version 0.1 — First shareable assessment
 
 **Focus:** one connected story rather than three disconnected collections of documents.
