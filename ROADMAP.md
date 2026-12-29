@@ -2,11 +2,11 @@
 
 The three pillars stay stable while case studies and evidence become more substantial. Version numbers describe portfolio maturity, not certification or production readiness.
 
-## Current priority — work through intake to decision
+## Completed example — AI governance intake
 
-The [guided simulation](simulations/intake-to-decision/README.md) is the next portfolio improvement, chosen to strengthen the lead offering in AI Governance Program Management. Work through a fictional submission together, retaining the participant's questions, stakeholder responses, evidence judgments, scope revisions, recommendation, and eventual fictional decision. Use the simulation overview's current checkpoint to resume the exercise.
+The [worked intake example](case-studies/ai-use-case-intake/README.md) demonstrates the lead offering in **AI Governance Program Management**: capture the request, clarify material questions, define scope and authority, identify evidence gaps and review routes, and prepare an intake disposition/handoff. The example and [reusable intake template](templates/ai-use-case-intake.md) are complete as portfolio deliverables. They do not claim an actual approved handoff, specialist sign-off, or deployment authorization.
 
-Complete the stages through participant choices rather than writing a predetermined approval. The executed technical evidence and broader program artifacts below remain subsequent development options. Authored scenario evidence will not be represented as actual test execution.
+The [extended simulation](simulations/intake-to-decision/README.md) is optional and paused at engineering review. It is not remaining work required to finish the intake example. Future additions should name their primary pillar and definition of done before expanding scope; see the [working agreement](AGENTS.md).
 
 ## Version 0.1 — First shareable assessment
 

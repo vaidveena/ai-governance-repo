@@ -14,9 +14,11 @@ This pillar addresses the organizational system around AI: executive sponsorship
 
 ## Evidence in this portfolio
 
+**[From AI Idea to Governed Review](../case-studies/ai-use-case-intake/README.md)** is the completed worked example for this pillar. It demonstrates request capture, scope clarification, accountability, proposed review routing, evidence-gap tracking, and a documented intake handoff. A [reusable intake template](../templates/ai-use-case-intake.md) supports adaptation.
+
 The internal agent case study includes a [defined system boundary](../case-studies/internal-ai-agent/01-context-and-scope.md), an [operating model](../case-studies/internal-ai-agent/05-operating-model.md), and a [deployment decision record](../case-studies/internal-ai-agent/07-deployment-decision.md).
 
-The [intake-to-decision simulation](../simulations/intake-to-decision/README.md) is an additional exercise in progress. It develops the questions, coordination, evidence judgments, and review decisions that lead to a defined assessment scope. Its overview links the current checkpoint and the records of participant choices, stakeholder responses, and open evidence needs.
+The [supporting simulation](../simulations/intake-to-decision/README.md) retains the detailed development records. Its engineering-review continuation is optional and paused; completion of the intake example does not depend on finishing downstream assessments.
 
 The roles are hypothetical. A live engagement would validate organizational authority, staffing, and existing policies before assigning accountability.
 

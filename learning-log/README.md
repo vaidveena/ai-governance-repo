@@ -76,6 +76,16 @@ At the participant's request, simplified the simulation overview into a short sc
 
 The exercise is paused at the engineering access-design review. Participant observations and a finding of adequacy remain pending. Publication of the work in progress does not imply design acceptance or pilot authorization.
 
+## Portfolio scope clarified — Complete the intake example
+
+**User direction:** showcase an intake example, tie the story to the governance pillar, and challenge future work that drifts from the three pillars.
+
+**Delivered:** [From AI Idea to Governed Review](../case-studies/ai-use-case-intake/README.md), a completed worked example under AI Governance Program Management; a reusable intake template; and intake-specific Upwork copy. The story centers on request capture, material clarifications, scope, accountability, proposed review routing, and a prepared handoff.
+
+**Completion boundary:** the intake portfolio example ends at a proposed disposition to route for specialist assessment. The optional engineering-review continuation stays paused. No specialist finding, actual organizational handoff acceptance, access grant, test result, or pilot authorization is inferred.
+
+**Working rule:** [AGENTS.md](../AGENTS.md) records the requirement to name the primary pillar, demonstrated capability, deliverable, and finish line, and to challenge scope drift.
+
 ## Entry template
 
 - **Date and artifact/version:**

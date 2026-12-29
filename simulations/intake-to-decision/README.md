@@ -1,6 +1,8 @@
 # AI intake-to-decision: a working simulation
 
-**Work in progress · Paused at the first engineering design review**
+**Core intake example complete · Optional engineering-review extension paused**
+
+**Start with [From AI Idea to Governed Review](../../case-studies/ai-use-case-intake/README.md)** for the concise portfolio case study. It demonstrates **AI Governance Program Management** and ends at the prepared intake handoff. The detailed records below support that completed example; downstream engineering and deployment work is an optional extension.
 
 A fictional software company wants an AI assistant to prepare weekly project reports. Veena plays the AI Governance Program Manager; the assistant facilitates and authors the fictional stakeholder responses. The exercise shows how an incomplete request becomes a defined scope, evidence requests, and eventually an accountable decision.
 
@@ -28,11 +30,11 @@ All company, project, and stakeholder details are invented. Controls and tests a
 | 5. Prepare the output | [Working project report template](07-working-project-report.md) |
 | 6. Review the first design | [Engineering proposal — review pending](10-engineering-design-proposal.md) |
 
-## Resume here
+## Optional extension: resume here
 
 Review the [engineering proposal](10-engineering-design-proposal.md). It uses a weekly user-to-project membership file and a nightly search index, without carrying document-specific permissions into the index.
 
-**Next task:** identify what engineering must change or demonstrate before the access design can be accepted. Participant observations and an adequacy finding remain pending; pausing the exercise does not accept the design.
+**Optional next task:** identify what engineering must change or demonstrate before the access design can be accepted. Participant observations and an adequacy finding remain pending; completing the intake example does not accept the design.
 
 To resume the conversation: **"Let's continue the intake-to-decision simulation at the engineering access review."**
 
