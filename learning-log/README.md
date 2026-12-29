@@ -86,6 +86,16 @@ The exercise is paused at the engineering access-design review. Participant obse
 
 **Working rule:** [AGENTS.md](../AGENTS.md) records the requirement to name the primary pillar, demonstrated capability, deliverable, and finish line, and to challenge scope drift.
 
+## Responsible AI — Memory with permission
+
+**Pillar and finish line:** Responsible AI Implementation & Operations; one memory-consent controller, synthetic evaluation, observed results, and concise case study. This broadens the portfolio beyond governance program management.
+
+**Implemented and executed:** separate [Memory Consent Lab](https://github.com/vaidveena/memory-consent-lab), with 27/27 scenarios matching expectations across 107 commands; 11 automated tests passing; browser smoke checks and an actual 390px viewport check passing. [The case study](../case-studies/memory-consent/README.md) links fixed source/evidence commits and explains the limits.
+
+**Design learning:** owner identity alone did not distinguish user consent from assistant proposals. An explicit trusted-origin contract and new scenarios were added during development. Forgetting also needs to account for pending context; the controller stores no raw value in prepared tickets and revalidates before delivery.
+
+**Boundary:** actual deterministic code execution using fictional fixtures. No model, natural-language consent understanding, production authentication, persistent database, provider retention, or machine unlearning was evaluated. The local component's deletion behavior does not retract already-delivered content.
+
 ## Entry template
 
 - **Date and artifact/version:**

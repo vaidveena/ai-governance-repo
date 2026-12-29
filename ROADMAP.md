@@ -8,6 +8,10 @@ The [worked intake example](case-studies/ai-use-case-intake/README.md) demonstra
 
 The [extended simulation](simulations/intake-to-decision/README.md) is optional and paused at engineering review. It is not remaining work required to finish the intake example. Future additions should name their primary pillar and definition of done before expanding scope; see the [working agreement](AGENTS.md).
 
+## Completed example — Responsible AI memory controls
+
+**[Memory with Permission](case-studies/memory-consent/README.md)** demonstrates **Responsible AI Implementation & Operations** through an implemented controller, interactive lab, and retained actual results for synthetic scenarios. The finish line is complete: 27 scenarios (107 commands), 11 automated tests, browser checks, and a bounded case narrative. Simulated identity, structured commands, and local memory are explicit limits; model integration, authenticated deployment, durable storage, and provider assurance are optional separate work.
+
 ## Version 0.1 — First shareable assessment
 
 **Focus:** one connected story rather than three disconnected collections of documents.
@@ -22,6 +26,8 @@ The [extended simulation](simulations/intake-to-decision/README.md) is optional 
 ## Version 0.2 — Add executed, reproducible evidence
 
 **Focus:** strengthen one claim at a time.
+
+This approach is demonstrated by the completed [memory-control evaluation](case-studies/memory-consent/README.md). The steps below remain a reusable pattern for other projects rather than unfinished work required for that example.
 
 1. Select a bounded demonstration, such as approval and execution-budget behavior in Agent Replay.
 2. Define the exact claim, candidate commit, cases, expected behavior, and evidence format.

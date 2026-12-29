@@ -14,6 +14,8 @@ This pillar addresses controls across design, evaluation, rollout, operation, ch
 
 ## Evidence in this portfolio
 
+**[Memory with Permission](../case-studies/memory-consent/README.md)** is a completed bounded prototype/evaluation example for this pillar. It connects privacy and user agency to implemented consent/lifecycle controls and actual execution evidence: 27 synthetic scenarios, 107 commands, 11 automated tests, and browser checks. The [technical repository](https://github.com/vaidveena/memory-consent-lab) retains the code and observations. No model or production identity system is evaluated.
+
 The internal agent case study contains a [control and evaluation plan](../case-studies/internal-ai-agent/06-controls-and-evaluation.md) and [monitoring and response plan](../case-studies/internal-ai-agent/08-monitoring-and-response.md).
 
 [Agent Replay](https://github.com/vaidveena/agent-replay), [Trace Ledger](https://github.com/vaidveena/trace-ledger), and [Eval Set Studio](https://github.com/vaidveena/eval-set-studio) illustrate selected mechanisms and their limitations. They are supporting experiments, not evidence that the fictional assistant has implemented the controls.

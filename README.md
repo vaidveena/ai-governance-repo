@@ -10,7 +10,9 @@ Read **[From AI Idea to Governed Review](case-studies/ai-use-case-intake/README.
 
 For a broader assessment example, see the **[Internal AI Agent Governance Assessment](case-studies/internal-ai-agent/README.md)**, covering impacts, risks, proposed controls, deployment conditions, and monitoring.
 
-**Portfolio simulations.** Organizations and stakeholder roles are fictional. Proposed controls are not established as implemented or effective. A completed portfolio example does not establish client delivery, certification, legal conclusions, or deployment readiness.
+For **Responsible AI Implementation & Operations**, explore **[Memory with Permission](case-studies/memory-consent/README.md)**: an implemented memory-consent controller with 27 executed synthetic scenarios, retained observations, and a browser demonstration.
+
+**Evidence boundaries.** The portfolio includes fictional design scenarios and bounded technical demonstrations. Each example distinguishes proposed controls from actual implementation and test evidence. A completed portfolio example does not establish client delivery, certification, legal conclusions, or production readiness.
 
 ## Three connected pillars
 
@@ -18,7 +20,7 @@ For a broader assessment example, see the **[Internal AI Agent Governance Assess
 | --- | --- | --- |
 | [AI Governance Program Management](pillars/governance-program-management.md) | Establish ownership, decision rights, workflows, and implementation priorities | [Worked AI intake and assessment handoff](case-studies/ai-use-case-intake/README.md) |
 | [AI Risk & Third-Party Assurance](pillars/risk-and-third-party-assurance.md) | Identify harms, assess vendor evidence, and track mitigation and residual risk | [Risk register](case-studies/internal-ai-agent/03-risk-register.md) and [vendor assessment](case-studies/internal-ai-agent/04-vendor-assessment.md) |
-| [Responsible AI Implementation & Operations](pillars/responsible-ai-operations.md) | Translate expectations into oversight, evaluation, monitoring, and response | [Control and evaluation plan](case-studies/internal-ai-agent/06-controls-and-evaluation.md) |
+| [Responsible AI Implementation & Operations](pillars/responsible-ai-operations.md) | Translate expectations into oversight, evaluation, monitoring, and response | [Implemented memory-consent controls and executed evaluation](case-studies/memory-consent/README.md) |
 
 ## Internal-agent assessment recommendation
 
@@ -36,6 +38,7 @@ Existing experiments remain in their own repositories. They illustrate selected 
 
 | Project | Relevant demonstration | Boundary |
 | --- | --- | --- |
+| [Memory Consent Lab](https://github.com/vaidveena/memory-consent-lab) | Explicit consent, purpose/owner checks, correction, forgetting, and pending-context invalidation | Deterministic controller; simulated identities; no model, durable database, or production authentication |
 | [Agent Replay](https://github.com/vaidveena/agent-replay) | Explicit approval, validation, allowed tools, and execution budgets | Deterministic simulation; no live agent or production authorization |
 | [Trace Ledger](https://github.com/vaidveena/trace-ledger) | Inspection of recorded errors, retries, and timing | Synthetic examples; not an audit or continuous monitoring service |
 | [Eval Set Studio](https://github.com/vaidveena/eval-set-studio) | Structured evaluation-data review and validation | Structural checks do not establish correctness, fairness, or representative coverage |
@@ -50,6 +53,7 @@ The case study's [source log](case-studies/internal-ai-agent/references.md) link
 - [Learning log](learning-log/README.md): substantive changes, feedback, and open questions.
 - [Upwork copy for the broader assessment](sharing/upwork-portfolio.md): its description and a personal publishing checklist.
 - [Upwork copy for the intake example](sharing/upwork-intake-example.md): a description focused on governance program management.
+- [Upwork copy for memory controls](sharing/upwork-memory-consent.md): a description focused on Responsible AI implementation and evaluation.
 - [Contributing](CONTRIBUTING.md): how to give useful feedback.
 
 Framework references support structured thinking. A mapping does not establish conformance. No numerical market forecasts, certification claims, or client outcomes are used in this portfolio.
