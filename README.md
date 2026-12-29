@@ -24,27 +24,6 @@ For **Responsible AI Implementation & Operations**, explore **[Memory with Permi
 | [AI Risk & Third-Party Assurance](pillars/risk-and-third-party-assurance.md) | Identify harms, assess vendor evidence, and track mitigation and residual risk | [Risk register](case-studies/internal-ai-agent/03-risk-register.md) and [vendor assessment](case-studies/internal-ai-agent/04-vendor-assessment.md) |
 | [Responsible AI Implementation & Operations](pillars/responsible-ai-operations.md) | Translate expectations into oversight, evaluation, monitoring, and response | [Implemented memory-consent controls and executed evaluation](case-studies/memory-consent/README.md) |
 
-## Planned: ISO/IEC 42001-aligned operating model
-
-**Primary pillar: AI Governance Program Management.** This proposed case is for leaders evaluating how an organization establishes, operates, reviews, and improves its AI management system (AIMS).
-
-The case will use the **Plan–Do–Check–Act (PDCA)** cycle to demonstrate an operating model in action. The cycle repeats as AI applications, suppliers, and risks change.
-
-| Phase | Purpose | Proposed case example |
-| --- | --- | --- |
-| **Plan** | Define scope, policy, objectives, roles, risk/impact assessment methods, and resources | Seabrook Residential identifies its AI applications, assigns owners, and establishes supplier-change requirements |
-| **Do** | Apply assessments and controls, train staff, manage suppliers, operate approvals, and maintain records | Teams register tools, complete reviews, and follow the vendor-change workflow |
-| **Check** | Monitor performance, evaluate objectives, conduct internal audits, and hold management reviews | An internal audit identifies a vendor-retention change that missed the required review |
-| **Act** | Address nonconformities, investigate causes, implement corrective action, verify effectiveness, and improve the system | The organization resolves the responsibility gap, updates the workflow, and verifies subsequent changes receive review |
-
-The management-system requirements span organizational context, leadership, planning, support, operation, performance evaluation, and improvement. Leadership, resources, communication, and documentation support the whole cycle.
-
-The fictional organization will bring property-listing drafts, maintenance-request summaries, and rental-application evidence support under one management system. The story follows a missed supplier-change review through accountable action, verification, and management review.
-
-**Portfolio story:** plan the governance system → operate it → discover a gap → correct the cause and verify improvement.
-
-**Finish line:** one worked PDCA simulation with traceable records. This case is planned; no operating-model implementation, audit findings, corrective-action results, or certification are claimed. Detailed clause and Annex A mappings require verification against an authorized copy of the standard before publication.
-
 ## Internal-agent assessment recommendation
 
 The proposed assistant reads approved project information and drafts a status update. A person reviews the output and publishes it separately. The assessment recommends **synthetic-data sandbox evaluation only**, with production use on hold until access, provider, evaluation, and oversight evidence is available. This is a portfolio recommendation; no organization has authorized a deployment.
