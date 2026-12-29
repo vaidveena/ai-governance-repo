@@ -12,7 +12,7 @@ AI governance program management — portfolio simulation
 
 ## Description
 
-Designed a worked AI intake process for a fictional project-reporting assistant. The example captures the business request, clarifying questions, ownership, sensitive-data concerns, and scope decisions. It defines a draft-only, 12-project use case and prepares specialist review routes, evidence requests, and an intake disposition. Includes a reusable template and decision log. This is a portfolio simulation; specialist reviews and deployment approval are outside the completed intake example.
+Demonstrates AI Governance Program Management by turning an informal AI request into a scoped, accountable review. Using a fictional project-reporting assistant, the example captures clarifying questions, scope decisions, ownership, evidence gaps, and proposed specialist review routes. Deliverables include a completed intake example, reusable template, decision log, and documented assessment handoff. Portfolio simulation; specialist assessments and deployment approval are outside this example.
 
 ## Portfolio link
 
@@ -24,4 +24,4 @@ Program management, AI governance, process design, stakeholder management, and r
 
 ## What this sample demonstrates
 
-Turning an informal AI request into a scoped, accountable review process with visible decisions, proposed owners, evidence gaps, and a defined next step. Review and personalize the description before sharing under your name.
+Turning an informal AI request into a scoped, accountable review—with clear ownership, evidence gaps, and a documented next step. Primary pillar: AI Governance Program Management. The endpoint is a prepared assessment handoff. Review and personalize the description before sharing under your name.

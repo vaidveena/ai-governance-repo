@@ -8,11 +8,13 @@
 
 **Audience:** prospective clients and hiring managers evaluating practical AI governance program-management capabilities.
 
-## The portfolio story
+## Project description
 
-A business team wants to introduce an AI tool quickly, but its request mixes several capabilities, assumes an existing software approval is sufficient, and leaves responsibilities unclear. The governance program manager establishes a usable intake process: capture the request, clarify the material questions, agree a review scope, identify decision owners and evidence needs, and prepare a documented handoff.
+**Turn an informal AI request into a scoped, accountable review—with clear ownership, evidence gaps, and a documented next step.**
 
-This example demonstrates how to organize an accountable AI review before implementation begins. The project-report assistant is the business use case used to demonstrate that process.
+This project demonstrates **AI Governance Program Management** through a fictional project-reporting assistant. It shows how to capture a business request, ask material clarifying questions, define the initial scope, establish decision rights, identify required reviewers and evidence, and prepare an assessment handoff.
+
+The completed deliverable is a worked intake example supported by a reusable template and decision records. Specialist assessments and deployment approval are subsequent stages, outside this example's completion boundary.
 
 ## Business context
 

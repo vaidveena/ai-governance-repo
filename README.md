@@ -6,7 +6,7 @@ An evolving portfolio by [Veena Vaidyanathan](https://github.com/vaidveena), foc
 
 ## Start here
 
-Read **[From AI Idea to Governed Review](case-studies/ai-use-case-intake/README.md)**: a completed worked intake example demonstrating **AI Governance Program Management**. Follow the original request, clarifying questions, scope choices, ownership, proposed review routes, and assessment handoff.
+Read **[From AI Idea to Governed Review](case-studies/ai-use-case-intake/README.md)**: a completed worked intake example demonstrating **AI Governance Program Management** by turning an informal AI request into a scoped, accountable review—with clear ownership, evidence gaps, and a documented next step. Follow the request through clarification, scope decisions, proposed review routing, and a prepared assessment handoff.
 
 For a broader assessment example, see the **[Internal AI Agent Governance Assessment](case-studies/internal-ai-agent/README.md)**, covering impacts, risks, proposed controls, deployment conditions, and monitoring.
 
