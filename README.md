@@ -6,6 +6,8 @@ An evolving portfolio by [Veena Vaidyanathan](https://github.com/vaidveena), foc
 
 ## Start here
 
+Explore **[Governing AI-Assisted Rental Application Review](case-studies/real-estate-nist-rmf/README.md)**: a fictional California real-estate governance blueprint applying **NIST AI RMF 1.0** through Govern, Map, Measure, and Manage. It leads with **AI Governance Program Management**, supported by risk assessment, and ends in a documented readiness recommendation.
+
 Read **[From AI Idea to Governed Review](case-studies/ai-use-case-intake/README.md)**: a completed worked intake example demonstrating **AI Governance Program Management** by turning an informal AI request into a scoped, accountable review—with clear ownership, evidence gaps, and a documented next step. Follow the request through clarification, scope decisions, proposed review routing, and a prepared assessment handoff.
 
 For a broader assessment example, see the **[Internal AI Agent Governance Assessment](case-studies/internal-ai-agent/README.md)**, covering impacts, risks, proposed controls, deployment conditions, and monitoring.
@@ -18,7 +20,7 @@ For **Responsible AI Implementation & Operations**, explore **[Memory with Permi
 
 | Pillar | Focus | Example artifact |
 | --- | --- | --- |
-| [AI Governance Program Management](pillars/governance-program-management.md) | Establish ownership, decision rights, workflows, and implementation priorities | [Worked AI intake and assessment handoff](case-studies/ai-use-case-intake/README.md) |
+| [AI Governance Program Management](pillars/governance-program-management.md) | Establish ownership, decision rights, workflows, and implementation priorities | [NIST AI RMF real-estate blueprint](case-studies/real-estate-nist-rmf/README.md) and [worked intake](case-studies/ai-use-case-intake/README.md) |
 | [AI Risk & Third-Party Assurance](pillars/risk-and-third-party-assurance.md) | Identify harms, assess vendor evidence, and track mitigation and residual risk | [Risk register](case-studies/internal-ai-agent/03-risk-register.md) and [vendor assessment](case-studies/internal-ai-agent/04-vendor-assessment.md) |
 | [Responsible AI Implementation & Operations](pillars/responsible-ai-operations.md) | Translate expectations into oversight, evaluation, monitoring, and response | [Implemented memory-consent controls and executed evaluation](case-studies/memory-consent/README.md) |
 
@@ -54,6 +56,7 @@ The case study's [source log](case-studies/internal-ai-agent/references.md) link
 - [Upwork copy for the broader assessment](sharing/upwork-portfolio.md): its description and a personal publishing checklist.
 - [Upwork copy for the intake example](sharing/upwork-intake-example.md): a description focused on governance program management.
 - [Upwork copy for memory controls](sharing/upwork-memory-consent.md): a description focused on Responsible AI implementation and evaluation.
+- [Upwork copy for the real-estate NIST case](sharing/upwork-real-estate-nist.md): a framework-led governance blueprint.
 - [Contributing](CONTRIBUTING.md): how to give useful feedback.
 
 Framework references support structured thinking. A mapping does not establish conformance. No numerical market forecasts, certification claims, or client outcomes are used in this portfolio.

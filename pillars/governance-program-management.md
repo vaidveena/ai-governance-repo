@@ -14,6 +14,8 @@ This pillar addresses the organizational system around AI: executive sponsorship
 
 ## Evidence in this portfolio
 
+**[Governing AI-Assisted Rental Application Review](../case-studies/real-estate-nist-rmf/README.md)** applies NIST AI RMF 1.0 to a fictional California real-estate use case. The completed blueprint connects all four functions to authority, applicant impacts, proposed evaluation/controls, risk treatment, and a readiness recommendation. Its mapping verifies 18 selected Core outcomes while keeping operational evidence and legal applicability gaps visible.
+
 **[From AI Idea to Governed Review](../case-studies/ai-use-case-intake/README.md)** is the completed worked example for this pillar. It demonstrates request capture, scope clarification, accountability, proposed review routing, evidence-gap tracking, and a documented intake handoff. A [reusable intake template](../templates/ai-use-case-intake.md) supports adaptation.
 
 The internal agent case study includes a [defined system boundary](../case-studies/internal-ai-agent/01-context-and-scope.md), an [operating model](../case-studies/internal-ai-agent/05-operating-model.md), and a [deployment decision record](../case-studies/internal-ai-agent/07-deployment-decision.md).

@@ -1,0 +1,167 @@
+{
+  "record_type": "Source review, not AI evaluation or implementation evidence",
+  "review_recorded_at": "2026-12-29T21:44:31.020744+00:00",
+  "framework_baseline": "NIST AI RMF 1.0 (2023)",
+  "official_outcome_source": "https://airc.nist.gov/docs/playbook.json",
+  "official_core_source": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+  "outcome_source_http_status": 200,
+  "selected_outcome_count": 18,
+  "full_core_applicability_review_completed": false,
+  "ai_system_tests_executed": 0,
+  "legal_applicability_determined": false,
+  "outcomes": [
+    {
+      "id": "GOVERN 1.1",
+      "function": "Govern",
+      "official_description": "Legal and regulatory requirements involving AI are understood, managed, and documented.",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    },
+    {
+      "id": "GOVERN 2.1",
+      "function": "Govern",
+      "official_description": "Roles and responsibilities and lines of communication related to mapping, measuring, and managing AI risks are documented and are clear to individuals and teams throughout the organization.",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    },
+    {
+      "id": "GOVERN 2.3",
+      "function": "Govern",
+      "official_description": "Executive leadership of the organization takes responsibility for decisions about risks associated with AI system development and deployment.",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    },
+    {
+      "id": "GOVERN 6.1",
+      "function": "Govern",
+      "official_description": "Policies and procedures are in place that address AI risks associated with third-party entities, including risks of infringement of a third party’s intellectual property or other rights.",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    },
+    {
+      "id": "MAP 1.1",
+      "function": "Map",
+      "official_description": "Intended purpose, potentially beneficial uses, context-specific laws, norms and expectations, and prospective settings in which the AI system will be deployed are understood and documented. Considerations include: specific set or types of users along with their expectations; potential positive and negative impacts of system uses to individuals, communities, organizations, society, and the planet; assumptions and related limitations about AI system purposes; uses and risks across the development or product AI lifecycle; TEVV and system metrics.",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    },
+    {
+      "id": "MAP 2.1",
+      "function": "Map",
+      "official_description": "The specific task, and methods used to implement the task, that the AI system will support is defined (e.g., classifiers, generative models, recommenders).",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    },
+    {
+      "id": "MAP 5.1",
+      "function": "Map",
+      "official_description": "Likelihood and magnitude of each identified impact (both potentially beneficial and harmful) based on expected use, past uses of AI systems in similar contexts, public incident reports, feedback from those external to the team that developed or deployed the AI system, or other data are identified and documented.",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    },
+    {
+      "id": "MAP 5.2",
+      "function": "Map",
+      "official_description": "Practices and personnel for supporting regular engagement with relevant AI actors and integrating feedback about positive, negative, and unanticipated impacts are in place and documented.",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    },
+    {
+      "id": "MEASURE 1.1",
+      "function": "Measure",
+      "official_description": "Approaches and metrics for measurement of AI risks enumerated during the Map function are selected for implementation starting with the most significant AI risks. The risks or trustworthiness characteristics that will not – or cannot – be measured are properly documented.",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    },
+    {
+      "id": "MEASURE 2.5",
+      "function": "Measure",
+      "official_description": "The AI system to be deployed is demonstrated to be valid and reliable. Limitations of the generalizability beyond the conditions under which the technology was developed are documented.",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    },
+    {
+      "id": "MEASURE 2.10",
+      "function": "Measure",
+      "official_description": "Privacy risk of the AI system – as identified in the MAP function – is examined and documented.",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    },
+    {
+      "id": "MEASURE 2.11",
+      "function": "Measure",
+      "official_description": "Fairness and bias – as identified in the MAP function – are evaluated and results are documented.",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    },
+    {
+      "id": "MEASURE 3.3",
+      "function": "Measure",
+      "official_description": "Feedback processes for end users and impacted communities to report problems and appeal system outcomes are established and integrated into AI system evaluation metrics.",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    },
+    {
+      "id": "MANAGE 1.1",
+      "function": "Manage",
+      "official_description": "A determination is made as to whether the AI system achieves its intended purpose and stated objectives and whether its development or deployment should proceed.",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    },
+    {
+      "id": "MANAGE 1.2",
+      "function": "Manage",
+      "official_description": "Treatment of documented AI risks is prioritized based on impact, likelihood, or available resources or methods.",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    },
+    {
+      "id": "MANAGE 3.1",
+      "function": "Manage",
+      "official_description": "AI risks and benefits from third-party resources are regularly monitored, and risk controls are applied and documented.",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    },
+    {
+      "id": "MANAGE 4.1",
+      "function": "Manage",
+      "official_description": "Post-deployment AI system monitoring plans are implemented, including mechanisms for capturing and evaluating input from users and other relevant AI actors, appeal and override, decommissioning, incident response, recovery, and change management.",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    },
+    {
+      "id": "MANAGE 4.3",
+      "function": "Manage",
+      "official_description": "Incidents and errors are communicated to relevant AI actors including affected communities. Processes for tracking, responding to, and recovering from incidents and errors are followed and documented.",
+      "implementation_evidence": "Not established; see mapped blueprint and evidence gaps"
+    }
+  ],
+  "reviewed_context_sources": [
+    {
+      "id": "H-01",
+      "url": "https://www.hud.gov/helping-americans/fair-housing-act-overview",
+      "http_status": 200,
+      "source_kind": "Federal agency overview"
+    },
+    {
+      "id": "H-02",
+      "url": "https://oag.ca.gov/housing",
+      "http_status": 200,
+      "source_kind": "California agency overview"
+    },
+    {
+      "id": "P-01",
+      "url": "https://cppa.ca.gov/regulations/",
+      "http_status": 200,
+      "source_kind": "California agency regulations index"
+    },
+    {
+      "id": "S-01",
+      "url": "https://www.law.cornell.edu/uscode/text/42/3604",
+      "http_status": 200,
+      "source_kind": "Secondary statutory reference"
+    },
+    {
+      "id": "S-02",
+      "url": "https://www.law.cornell.edu/uscode/text/15/1681m",
+      "http_status": 200,
+      "source_kind": "Secondary statutory reference"
+    }
+  ],
+  "material_access_limits": [
+    {
+      "url": "https://calcivilrights.ca.gov/housing/",
+      "http_status": 403,
+      "content_reviewed": false
+    },
+    {
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12955.&lawCode=GOV",
+      "http_status": 403,
+      "content_reviewed": false
+    }
+  ],
+  "limits": "Official NIST outcome text verified for a selected mapping. Context sources are incomplete and do not establish legal applicability. Authored risk estimates, controls and tests are proposals; no implementation, organizational approval, live applicant processing, or AI-system evaluation occurred."
+}

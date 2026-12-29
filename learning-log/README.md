@@ -96,6 +96,18 @@ The exercise is paused at the engineering access-design review. Participant obse
 
 **Boundary:** actual deterministic code execution using fictional fixtures. No model, natural-language consent understanding, production authentication, persistent database, provider retention, or machine unlearning was evaluated. The local component's deletion behavior does not retract already-delivered content.
 
+## NIST AI RMF — California real-estate case
+
+**Pillar and finish line:** AI Governance Program Management, supporting AI Risk & Third-Party Assurance. One worked implementation blueprint covering Govern, Map, Measure, Manage and an explicit readiness recommendation.
+
+**User-selected context:** AI tenant-screening support in California, narrowed by agreement to organizing and summarizing approved application evidence for human review. No AI scoring, ranking, eligibility inference, approval/rejection recommendations, or automated decisions are in scope.
+
+**Delivered:** [the case study](../case-studies/real-estate-nist-rmf/README.md), four function artifacts, 18 selected Core mappings checked against official NIST sources, an eight-risk register, proposed measurement criteria, a decision record, source/access limits, and Upwork copy. All controls, metric thresholds and domain assignments are proposed.
+
+**Learning:** a mapped framework outcome is not an achieved operational outcome. A support-only label and human review also do not settle actual impacts or legal applicability. Source/document checks are distinct from AI-system evaluation.
+
+**Recommendation:** synthetic-data sandbox only after its conditions and ordinary tool approval; hold real-applicant processing and operational use pending evidence and authorized decisions. No tests, approvals, specialist findings, consultations, or measured benefits were invented to complete the portfolio blueprint.
+
 ## Entry template
 
 - **Date and artifact/version:**

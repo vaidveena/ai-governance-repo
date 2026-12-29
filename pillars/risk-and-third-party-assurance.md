@@ -14,6 +14,8 @@ This pillar connects affected people, business context, technical failure modes,
 
 ## Evidence in this portfolio
 
+The [real-estate NIST AI RMF blueprint](../case-studies/real-estate-nist-rmf/README.md) uses this pillar to support governance program management: an eight-risk register, product-specific third-party evidence requirements, and a legal-applicability review register. These are worked designs; no actual vendor clearance or specialist legal/security assessment is claimed.
+
 Start with the [impact assessment](../case-studies/internal-ai-agent/02-impact-assessment.md), [risk register](../case-studies/internal-ai-agent/03-risk-register.md), and [vendor assessment](../case-studies/internal-ai-agent/04-vendor-assessment.md).
 
 No vendor has been assessed from actual contracts or test results. The sample vendor assessment records requested evidence and open decisions rather than inventing satisfactory answers.

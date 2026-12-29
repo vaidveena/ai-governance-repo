@@ -12,6 +12,10 @@ The [extended simulation](simulations/intake-to-decision/README.md) is optional 
 
 **[Memory with Permission](case-studies/memory-consent/README.md)** demonstrates **Responsible AI Implementation & Operations** through an implemented controller, interactive lab, and retained actual results for synthetic scenarios. The finish line is complete: 27 scenarios (107 commands), 11 automated tests, browser checks, and a bounded case narrative. Simulated identity, structured commands, and local memory are explicit limits; model integration, authenticated deployment, durable storage, and provider assurance are optional separate work.
 
+## Completed example — NIST AI RMF in California real estate
+
+**[Governing AI-Assisted Rental Application Review](case-studies/real-estate-nist-rmf/README.md)** leads with **AI Governance Program Management**, supported by risk assessment. The finish line is complete: one worked implementation blueprint across Govern, Map, Measure and Manage, an 18-outcome verified source mapping, a risk/evaluation design, and a documented readiness recommendation. No system tests, actual organizational implementation, or legal/deployment approval are claimed.
+
 ## Version 0.1 — First shareable assessment
 
 **Focus:** one connected story rather than three disconnected collections of documents.
