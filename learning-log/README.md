@@ -16,6 +16,16 @@ Record substantive learning, feedback, and changes to assessment judgment. Do no
 
 **Next:** personal review, focused feedback, and one reproducible demonstration with a clearly bounded claim. No model or control tests were executed as part of the assessment.
 
+## Intake-to-decision simulation — Round 1 preparation
+
+**Focus:** demonstrate governance program management before the system boundary and review path have been settled.
+
+**Prepared:** a fictional business context, an incomplete sponsor submission, a participant review workbook, and evidence/action/decision registers. See the [simulation](../simulations/intake-to-decision/README.md).
+
+**Pending:** the participant's first three clarification questions. No stakeholder response, review route, approval, or control test has been completed in the exercise.
+
+**Design choice:** keep the submitted request intact and record later revisions separately, so readers can see how evidence and participant judgment affect scope and decisions.
+
 ## Entry template
 
 - **Date and artifact/version:**

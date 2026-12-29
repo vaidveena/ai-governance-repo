@@ -24,6 +24,10 @@ The proposed assistant reads approved project information and drafts a status up
 
 Follow the reasoning: [scope](case-studies/internal-ai-agent/01-context-and-scope.md) → [impacts](case-studies/internal-ai-agent/02-impact-assessment.md) → [risks](case-studies/internal-ai-agent/03-risk-register.md) → [controls](case-studies/internal-ai-agent/06-controls-and-evaluation.md) → [decision](case-studies/internal-ai-agent/07-deployment-decision.md) → [monitoring](case-studies/internal-ai-agent/08-monitoring-and-response.md).
 
+## Working simulation: from intake to decision
+
+The [guided intake-to-decision simulation](simulations/intake-to-decision/README.md) follows a fictional team's initial request through clarification, evidence review, scope changes, and an accountable decision. It is being developed round by round, with participant choices and stakeholder responses retained as distinct records. **Current stage: intake received; clarification pending.**
+
 ## Supporting technical work
 
 Existing experiments remain in their own repositories. They illustrate selected mechanisms; they do not establish production control effectiveness.

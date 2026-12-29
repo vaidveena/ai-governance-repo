@@ -2,6 +2,12 @@
 
 The three pillars stay stable while case studies and evidence become more substantial. Version numbers describe portfolio maturity, not certification or production readiness.
 
+## Current priority — work through intake to decision
+
+The [guided simulation](simulations/intake-to-decision/README.md) is the next portfolio improvement, chosen to strengthen the lead offering in AI Governance Program Management. Work through a fictional submission together, retaining the participant's questions, stakeholder responses, evidence judgments, scope revisions, recommendation, and eventual fictional decision. Current stage: Round 1, clarification pending.
+
+Complete the stages through participant choices rather than writing a predetermined approval. The executed technical evidence and broader program artifacts below remain subsequent development options. Authored scenario evidence will not be represented as actual test execution.
+
 ## Version 0.1 — First shareable assessment
 
 **Focus:** one connected story rather than three disconnected collections of documents.
