@@ -1,0 +1,25 @@
+# Responsible AI Implementation & Operations
+
+**Question:** How are responsible AI expectations translated into system behavior and maintained after deployment?
+
+This pillar addresses controls across design, evaluation, rollout, operation, change, and retirement. Relevant concerns include reliability, privacy, transparency, fairness in context, and meaningful human oversight.
+
+## Capabilities to demonstrate
+
+- Specify what an AI system may do, when it must stop, and when human approval is required.
+- Define representative evaluations, failure cases, release criteria, and independent review.
+- Provide users with source evidence, limitations, and a route to challenge or correct outputs.
+- Monitor control failures and adverse impacts, with escalation and suspension authority.
+- Reassess provider, model, permission, prompt, and intended-use changes.
+
+## Evidence in this portfolio
+
+The internal agent case study contains a [control and evaluation plan](../case-studies/internal-ai-agent/06-controls-and-evaluation.md) and [monitoring and response plan](../case-studies/internal-ai-agent/08-monitoring-and-response.md).
+
+[Agent Replay](https://github.com/vaidveena/agent-replay), [Trace Ledger](https://github.com/vaidveena/trace-ledger), and [Eval Set Studio](https://github.com/vaidveena/eval-set-studio) illustrate selected mechanisms and their limitations. They are supporting experiments, not evidence that the fictional assistant has implemented the controls.
+
+## Quality bar
+
+Each important control should have an owner, an implementation location, a test or review method, retained evidence, and a response when it fails. Human review should include sufficient context and authority to reject or escalate an output.
+
+[Return to portfolio](../README.md)
