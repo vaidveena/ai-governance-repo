@@ -70,6 +70,12 @@ Record substantive learning, feedback, and changes to assessment judgment. Do no
 
 **Pending:** participant design observations and evidence requests; exact inputs and identities; provider, evaluation, operational, and authorized pilot decisions. No actual model or control test was run.
 
+## Intake-to-decision simulation — Publication checkpoint
+
+At the participant's request, simplified the simulation overview into a short scope summary, ordered reading path, and explicit resume point. Detailed records remain available. Four participant choices are retained: clarification topics, 12 individual reports, retention of restricted projects, and draft-only output.
+
+The exercise is paused at the engineering access-design review. Participant observations and a finding of adequacy remain pending. Publication of the work in progress does not imply design acceptance or pilot authorization.
+
 ## Entry template
 
 - **Date and artifact/version:**

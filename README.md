@@ -8,6 +8,8 @@ An evolving portfolio by [Veena Vaidyanathan](https://github.com/vaidveena), foc
 
 Read the **[Internal AI Agent Governance Assessment](case-studies/internal-ai-agent/README.md)**: a worked portfolio simulation covering a project-status assistant, from business context and risk assessment through a deployment recommendation and monitoring plan.
 
+For the step-by-step program-management work, explore the **[Intake-to-Decision Simulation](simulations/intake-to-decision/README.md)**: the original request, participant questions, scope decisions, and review evidence. Published as work in progress, with a short summary and resume point.
+
 **Version 0.1 · 29 December 2026 · Design-stage assessment.** The scenario, organization, and role assignments are fictional. Controls are proposed; implementation and effectiveness are not established. This is a sample of an assessment approach, not a completed client engagement, certification, or legal opinion.
 
 ## Three connected pillars

@@ -1,6 +1,6 @@
 # AIG-001 — Review workbook
 
-**Working participant record · Round 3, initial design evidence review · No pilot authorization**
+**Working participant record · Paused at Round 3, initial design evidence review · No pilot authorization**
 
 This workbook will incorporate Veena's actual choices in the exercise. Fictional stakeholder agreement, technical effectiveness, and authorized decisions will not be inferred from editing this document.
 
@@ -10,7 +10,7 @@ This workbook will incorporate Veena's actual choices in the exercise. Fictional
 | --- | --- |
 | Request | AIG-001, Project Brief |
 | Original submission | [SIM-01](01-intake-submission.md) |
-| Current state | Participant chose draft-only for all 12 retained projects; fictional sponsor agrees; initial engineering proposal available for review |
+| Current state | Paused at participant request for publication of progress; draft-only scope agreed for review; engineering proposal unreviewed |
 | Intake coordinator | Participant acting as AI Governance Program Manager |
 | Confirmed business need | Sponsor-reported reporting effort; baseline unverified |
 | Accepted system boundary | HLP-001 through HLP-012; private individual drafts; authorized human review/publication outside assistant; input records and access/processing approvals pending |
