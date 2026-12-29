@@ -22,9 +22,19 @@ Record substantive learning, feedback, and changes to assessment judgment. Do no
 
 **Prepared:** a fictional business context, an incomplete sponsor submission, a participant review workbook, and evidence/action/decision registers. See the [simulation](../simulations/intake-to-decision/README.md).
 
-**Pending:** the participant's first three clarification questions. No stakeholder response, review route, approval, or control test has been completed in the exercise.
+**Status at preparation:** participant clarifications were pending. The subsequent entry records the first completed exchange; no route, approval, or control test was completed during setup.
 
 **Design choice:** keep the submitted request intact and record later revisions separately, so readers can see how evidence and participant judgment affect scope and decisions.
+
+## Intake-to-decision simulation — First clarification exchange
+
+**Participant contribution:** Veena supplied four questions about confidential projects and shared access, report audiences, project RACI/hierarchies, and per-project versus aggregated reporting. The [clarification record](../simulations/intake-to-decision/03-clarification-request.md) preserves her wording and labels facilitator refinements.
+
+**Simulation development:** the facilitator authored [stakeholder responses](../simulations/intake-to-decision/04-stakeholder-responses.md). These introduce unresolved project-level access enforcement, mixed report audiences, missing ownership, and an executive-digest request. These are scenario assertions, not real discoveries or test evidence.
+
+**Learning:** distinguish service credentials from effective user-level authorization, RACI from access permissions, and source access from the audience for a derived report. Aggregation can introduce a new distribution boundary.
+
+**Pending:** the participant's proposed initial scope and subsequent routing. No scope reduction or pilot has been approved; provider, technical, privacy, quality, and operational evidence remain open.
 
 ## Entry template
 
