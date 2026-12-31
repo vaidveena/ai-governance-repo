@@ -18,6 +18,8 @@ This pillar addresses controls across design, evaluation, rollout, operation, ch
 
 The internal agent case study contains a [control and evaluation plan](../case-studies/internal-ai-agent/06-controls-and-evaluation.md) and [monitoring and response plan](../case-studies/internal-ai-agent/08-monitoring-and-response.md).
 
+**[Governed Vendor-Change Review with Hermes](../case-studies/hermes-vendor-review/README.md)** adds an early agent implementation experiment: local inference, scoped document and draft-submission tools, disabled persistent memory, and retained failures. The latest recorded agent run retrieved the documents and generated a narrative but skipped the required structured submission. Its handoff remains incomplete; the seven development trials are not a benchmark or completed vendor assessment.
+
 [Agent Replay](https://github.com/vaidveena/agent-replay), [Trace Ledger](https://github.com/vaidveena/trace-ledger), and [Eval Set Studio](https://github.com/vaidveena/eval-set-studio) illustrate selected mechanisms and their limitations. They are supporting experiments, not evidence that the fictional assistant has implemented the controls.
 
 ## Quality bar

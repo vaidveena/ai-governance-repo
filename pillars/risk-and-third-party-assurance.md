@@ -20,6 +20,8 @@ Start with the [impact assessment](../case-studies/internal-ai-agent/02-impact-a
 
 No vendor has been assessed from actual contracts or test results. The sample vendor assessment records requested evidence and open decisions rather than inventing satisfactory answers.
 
+The [Hermes vendor-change review experiment](../case-studies/hermes-vendor-review/README.md) applies local AI to a synthetic supplier retention change. It supports this pillar through evidence-gap identification and review routing, while leading with Responsible AI implementation. Its model outputs do not establish an actual provider assessment or clearance.
+
 ## Treatment of compliance
 
 Compliance readiness is part of this pillar. Applicability depends on jurisdiction, sector, deployment role, intended use, and data. A live engagement should identify these first, obtain qualified interpretation where needed, and record sources and review dates. This portfolio does not claim legal expertise, regulatory approval, or ISO certification.
