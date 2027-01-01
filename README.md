@@ -16,6 +16,8 @@ For **Responsible AI Implementation & Operations**, explore **[Memory with Permi
 
 For a local agent experiment, see **[Governed Vendor-Change Review with Hermes](case-studies/hermes-vendor-review/README.md)**: real local model runs against a synthetic supplier-change case, scoped retrieval and draft tools, and an explicitly incomplete review handoff. It leads with Responsible AI Implementation & Operations and supports AI Risk & Third-Party Assurance.
 
+Try **[New Year Agent Checkup](case-studies/agent-checkup-2027/README.md)** for an inspecting-agent demonstration: eight authored configuration/evidence checks, a separate read-only Hermes inspector, and an actual local browser/model run. Its findings preserve missing evidence and remain separate from unreviewed model commentary.
+
 **Evidence boundaries.** The portfolio includes fictional design scenarios and bounded technical demonstrations. Each example distinguishes proposed controls from actual implementation and test evidence. A completed portfolio example does not establish client delivery, certification, legal conclusions, or production readiness.
 
 ## Three connected pillars
@@ -44,6 +46,7 @@ Existing experiments remain in their own repositories. They illustrate selected 
 | --- | --- | --- |
 | [Memory Consent Lab](https://github.com/vaidveena/memory-consent-lab) | Explicit consent, purpose/owner checks, correction, forgetting, and pending-context invalidation | Deterministic controller; simulated identities; no model, durable database, or production authentication |
 | [Hermes Vendor Review Lab](https://github.com/vaidveena/hermes-vendor-review-lab) | Local model review, scoped tools, evidence validation, and incomplete-handoff detection | One synthetic case; seven development trials across changing versions; structured agent handoff and human semantic assessment unfinished |
+| [Agent Checkup 2027](https://github.com/vaidveena/agent-checkup-2027) | Selected-project configuration checks, historical/current evidence separation, and a two-tool Hermes inspector | One retained local model/browser run; lab-specific criteria; commentary unreviewed; no control-effectiveness or deployment-approval conclusion |
 | [Agent Replay](https://github.com/vaidveena/agent-replay) | Explicit approval, validation, allowed tools, and execution budgets | Deterministic simulation; no live agent or production authorization |
 | [Trace Ledger](https://github.com/vaidveena/trace-ledger) | Inspection of recorded errors, retries, and timing | Synthetic examples; not an audit or continuous monitoring service |
 | [Eval Set Studio](https://github.com/vaidveena/eval-set-studio) | Structured evaluation-data review and validation | Structural checks do not establish correctness, fairness, or representative coverage |

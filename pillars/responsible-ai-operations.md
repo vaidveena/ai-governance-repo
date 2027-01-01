@@ -20,6 +20,8 @@ The internal agent case study contains a [control and evaluation plan](../case-s
 
 **[Governed Vendor-Change Review with Hermes](../case-studies/hermes-vendor-review/README.md)** adds an early agent implementation experiment: local inference, scoped document and draft-submission tools, disabled persistent memory, and retained failures. The latest recorded agent run retrieved the documents and generated a narrative but skipped the required structured submission. Its handoff remains incomplete; the seven development trials are not a benchmark or completed vendor assessment.
 
+**[New Year Agent Checkup](../case-studies/agent-checkup-2027/README.md)** demonstrates a separate read-only inspector reviewing that prototype's selected configuration and evidence. Eight authored checks, actual tool-call records, and a retained local browser/model run show how to keep historical results, current evidence gaps, and unreviewed interpretation distinct. The app does not provide a readiness score, independent assurance, or deployment approval.
+
 [Agent Replay](https://github.com/vaidveena/agent-replay), [Trace Ledger](https://github.com/vaidveena/trace-ledger), and [Eval Set Studio](https://github.com/vaidveena/eval-set-studio) illustrate selected mechanisms and their limitations. They are supporting experiments, not evidence that the fictional assistant has implemented the controls.
 
 ## Quality bar
